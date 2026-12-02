@@ -1,7 +1,7 @@
 Changelog
 ===========
 
-* next on Dec 2, 2026
+* 0.11.67 on Dec 2, 2026
   * Update to Clojure 1.12.8
 * 0.10.63 on Nov 18, 2026
   * Update to Clojure 1.12.7
